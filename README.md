@@ -33,7 +33,7 @@ Windows x64 &nbsp; · &nbsp; Français et anglais
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Zone de notification</strong><p>Réduisez la fenêtre et retrouvez-la depuis son icône ou avec votre raccourci.</p></td>
-<td width="50%" valign="top"><strong>Douze profils Roblox et Universal bêta</strong><p>Retrouvez les options adaptées à votre jeu ou essayez le mode générique sur un autre jeu Roblox.</p></td>
+<td width="50%" valign="top"><strong>Profils Roblox et Universal bêta</strong><p>Retrouvez les options adaptées à votre jeu ou essayez le mode générique sur un autre jeu Roblox.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Liste blanche permanente</strong><p>Enregistrez les comptes reconnus que vous souhaitez toujours exclure de l’affichage et de l’assistance.</p></td>
@@ -49,6 +49,8 @@ Ajoutez un bonus de **0 à 200 studs/s** à la vitesse du jeu dans **Local · b�
 Le bonus est réappliqué si le jeu réinitialise la vitesse. **Arrêter et rétablir** ou **F12** restaure la vitesse de base. La compatibilité dépend du jeu et du personnage utilisé.
 
 ![Réglage de la vitesse de déplacement](.github/readme/local-fr.png)
+
+**Basketball Zero** dispose aussi d’un dribble personnalisé : activez-le, réglez sa portée de **×1 à ×4**, puis appliquez. ×1 conserve la portée normale ; le réglage peut ensuite être ajusté en direct.
 
 </details>
 
@@ -75,6 +77,7 @@ Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Sh
 
 | Profil | À savoir |
 | :--- | :--- |
+| **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec portée réglable de ×1 à ×4. |
 | **BloxStrike** | Bomb Defusal : joueurs et bots, équipes automatiques. Cadres et suivi sur les adversaires visibles uniquement. |
 | **BRM5** | PvP Sandbox : équipes automatiques avec les marqueurs d’alliés du jeu actifs. Les autres modes ne sont pas pris en charge. |
 | **Universal · bêta** | Joueurs et équipes Roblox standard. La compatibilité varie selon le jeu ; bots et systèmes personnalisés non garantis. Préférez le profil dédié lorsqu’il existe. |

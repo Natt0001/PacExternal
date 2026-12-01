@@ -33,7 +33,7 @@ Windows x64 &nbsp; · &nbsp; English and French
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Notification area</strong><p>Minimize the window and restore it from its icon or with your shortcut.</p></td>
-<td width="50%" valign="top"><strong>Twelve Roblox profiles and Universal beta</strong><p>Choose the options suited to your game or try the generic mode in another Roblox game.</p></td>
+<td width="50%" valign="top"><strong>Roblox profiles and Universal beta</strong><p>Choose the options suited to your game or try the generic mode in another Roblox game.</p></td>
 </tr>
 <tr>
 <td width="50%" valign="top"><strong>Permanent whitelist</strong><p>Save recognized accounts to always exclude them from visuals and assistance.</p></td>
@@ -49,6 +49,8 @@ Add a bonus of **0 to 200 studs/s** to the game's speed in **Local · beta**, th
 The bonus reapplies if the game resets the speed. **Stop and restore** or **F12** restores the base speed. Compatibility depends on the game and character.
 
 ![Movement speed settings](.github/readme/local-en.png)
+
+**Basketball Zero** also includes custom dribbling: enable it, set the reach from **×1 to ×4**, then apply. ×1 keeps the normal reach; you can then adjust the setting live.
 
 </details>
 
@@ -75,6 +77,7 @@ Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Sh
 
 | Profile | Compatibility |
 | :--- | :--- |
+| **Basketball Zero** | Movement speed bonus and custom dribble reach from ×1 to ×4. |
 | **BloxStrike** | Bomb Defusal: players, bots and automatic teams. Boxes and tracking are limited to visible opponents. |
 | **BRM5** | PvP Sandbox: automatic teams with the game's teammate markers enabled. Other modes are not supported. |
 | **Universal · beta** | Standard Roblox players and teams. Compatibility varies by game; bots and custom systems are not guaranteed. Prefer the dedicated profile when available. |
