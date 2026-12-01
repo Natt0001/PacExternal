@@ -50,7 +50,7 @@ Le bonus est réappliqué si le jeu réinitialise la vitesse. **Arrêter et rét
 
 ![Réglage de la vitesse de déplacement](.github/readme/local-fr.png)
 
-**Basketball Zero** dispose aussi d’un dribble personnalisé : activez-le, réglez sa portée de **×1 à ×4**, puis appliquez. ×1 conserve la portée normale ; le réglage peut ensuite être ajusté en direct.
+**Basketball Zero** dispose aussi d’un dribble personnalisé : activez-le, réglez son amplification de **×1 à ×4**, puis appliquez. ×1 conserve le geste normal ; le réglage peut ensuite être ajusté en direct. La distance obtenue dépend du déplacement et des obstacles.
 
 </details>
 
@@ -77,7 +77,7 @@ Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Sh
 
 | Profil | À savoir |
 | :--- | :--- |
-| **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec portée réglable de ×1 à ×4. |
+| **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec amplification réglable de ×1 à ×4. |
 | **BloxStrike** | Bomb Defusal : joueurs et bots, équipes automatiques. Cadres et suivi sur les adversaires visibles uniquement. |
 | **BRM5** | PvP Sandbox : équipes automatiques avec les marqueurs d’alliés du jeu actifs. Les autres modes ne sont pas pris en charge. |
 | **Universal · bêta** | Joueurs et équipes Roblox standard. La compatibilité varie selon le jeu ; bots et systèmes personnalisés non garantis. Préférez le profil dédié lorsqu’il existe. |

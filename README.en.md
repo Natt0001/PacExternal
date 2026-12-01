@@ -50,7 +50,7 @@ The bonus reapplies if the game resets the speed. **Stop and restore** or **F12*
 
 ![Movement speed settings](.github/readme/local-en.png)
 
-**Basketball Zero** also includes custom dribbling: enable it, set the reach from **×1 to ×4**, then apply. ×1 keeps the normal reach; you can then adjust the setting live.
+**Basketball Zero** also includes custom dribbling: enable it, set the amplification from **×1 to ×4**, then apply. ×1 keeps the normal move; you can then adjust the setting live. The resulting distance depends on movement and obstacles.
 
 </details>
 
@@ -77,7 +77,7 @@ Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Sh
 
 | Profile | Compatibility |
 | :--- | :--- |
-| **Basketball Zero** | Movement speed bonus and custom dribble reach from ×1 to ×4. |
+| **Basketball Zero** | Movement speed bonus and custom dribble amplification from ×1 to ×4. |
 | **BloxStrike** | Bomb Defusal: players, bots and automatic teams. Boxes and tracking are limited to visible opponents. |
 | **BRM5** | PvP Sandbox: automatic teams with the game's teammate markers enabled. Other modes are not supported. |
 | **Universal · beta** | Standard Roblox players and teams. Compatibility varies by game; bots and custom systems are not guaranteed. Prefer the dedicated profile when available. |
