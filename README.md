@@ -42,6 +42,19 @@ Windows x64 &nbsp; · &nbsp; Français et anglais
 </table>
 
 <details>
+<summary>Blade Ball · bêta</summary>
+
+Activez l’assistance parry et choisissez son raccourci. Le suivi de balle affiche sa direction, sa distance et son cadre, y compris un repère hors écran.
+
+La **distance minimale de départ** se règle de **0 à 100 unités**. La zone augmente ensuite automatiquement avec la vitesse d’approche. À 0, la balle doit atteindre l’intérieur du personnage à faible vitesse. Le réglage reste facultatif : l’anticipation automatique est conservée par défaut.
+
+Des ratés restent possibles sur les échanges très rapides et pendant les saccades.
+
+![Profil Blade Ball et distance minimale](.github/readme/blade-fr.png)
+
+</details>
+
+<details>
 <summary>Vitesse de déplacement · bêta</summary>
 
 Ajoutez un bonus de **0 à 200 studs/s** à la vitesse du jeu dans **Local · bêta**, puis cliquez sur **Appliquer**. Exemple : une base de 20 et un bonus de 30 donnent une vitesse de 50. À 0, aucun bonus n’est ajouté.
@@ -71,12 +84,13 @@ Le bonus est réappliqué si le jeu réinitialise la vitesse. **Arrêter et rét
 
 ## Jeux
 
-RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike et BRM5.
+RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5 et Blade Ball.
 
 Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Shot sont en chacun pour soi. Dans RIVALS, les coéquipiers reconnus depuis le tableau restent mémorisés jusqu’au changement de serveur.
 
 | Profil | À savoir |
 | :--- | :--- |
+| **Blade Ball · bêta** | Parry automatique, raccourci, suivi de balle et distance minimale personnalisable. Des ratés restent possibles sur les échanges très rapides. |
 | **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec amplification réglable de ×1 à ×4. |
 | **BloxStrike** | Bomb Defusal : joueurs et bots, équipes automatiques. Cadres et suivi sur les adversaires visibles uniquement. |
 | **BRM5** | PvP Sandbox : équipes automatiques avec les marqueurs d’alliés du jeu actifs. Les autres modes ne sont pas pris en charge. |

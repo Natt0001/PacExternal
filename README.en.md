@@ -42,6 +42,19 @@ Windows x64 &nbsp; · &nbsp; English and French
 </table>
 
 <details>
+<summary>Blade Ball · beta</summary>
+
+Enable parry assistance and choose its shortcut. Ball tracking shows its direction, distance and box, including an off-screen indicator.
+
+Set the **starting minimum distance** from **0 to 100 studs**. The zone then grows automatically with approach speed. At 0, a slow ball must reach inside your character. This setting is optional: automatic anticipation remains the default.
+
+Misses can still occur during very fast exchanges and frame stutters.
+
+![Blade Ball profile and minimum distance](.github/readme/blade-en.png)
+
+</details>
+
+<details>
 <summary>Movement speed · beta</summary>
 
 Add a bonus of **0 to 200 studs/s** to the game's speed in **Local · beta**, then select **Apply**. For example, a base of 20 and a bonus of 30 give a speed of 50. Zero adds no bonus.
@@ -71,12 +84,13 @@ The bonus reapplies if the game resets the speed. **Stop and restore** or **F12*
 
 ## Games
 
-RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike and BRM5.
+RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5 and Blade Ball.
 
 Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Shot are free for all. In RIVALS, teammates identified from the scoreboard are remembered until you change servers.
 
 | Profile | Compatibility |
 | :--- | :--- |
+| **Blade Ball · beta** | Automatic parry, shortcut, ball tracking and adjustable minimum distance. Misses remain possible during very fast exchanges. |
 | **Basketball Zero** | Movement speed bonus and custom dribble amplification from ×1 to ×4. |
 | **BloxStrike** | Bomb Defusal: players, bots and automatic teams. Boxes and tracking are limited to visible opponents. |
 | **BRM5** | PvP Sandbox: automatic teams with the game's teammate markers enabled. Other modes are not supported. |
