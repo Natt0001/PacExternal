@@ -46,9 +46,11 @@ Windows x64 &nbsp; · &nbsp; Français et anglais
 
 Activez l’assistance parry et choisissez son raccourci. Le suivi de balle affiche sa direction, sa distance et son cadre, y compris un repère hors écran.
 
+Activez **Lag Ball** dans les paramètres de Blade Ball. **Smooth Ball n’est pas pris en charge.**
+
 La **distance minimale de départ** se règle de **0 à 100 unités**. La zone augmente ensuite automatiquement avec la vitesse d’approche. À 0, la balle doit atteindre l’intérieur du personnage à faible vitesse. Le réglage reste facultatif : l’anticipation automatique est conservée par défaut.
 
-Des ratés restent possibles sur les échanges très rapides et pendant les saccades.
+Des ratés restent possibles à très haute vitesse et à courte distance d’un adversaire.
 
 ![Profil Blade Ball et distance minimale](.github/readme/blade-fr.png)
 

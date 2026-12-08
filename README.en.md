@@ -46,9 +46,11 @@ Windows x64 &nbsp; · &nbsp; English and French
 
 Enable parry assistance and choose its shortcut. Ball tracking shows its direction, distance and box, including an off-screen indicator.
 
+Enable **Lag Ball** in Blade Ball settings. **Smooth Ball is not supported.**
+
 Set the **starting minimum distance** from **0 to 100 studs**. The zone then grows automatically with approach speed. At 0, a slow ball must reach inside your character. This setting is optional: automatic anticipation remains the default.
 
-Misses can still occur during very fast exchanges and frame stutters.
+Misses can still occur at very high speed and close to an opponent.
 
 ![Blade Ball profile and minimum distance](.github/readme/blade-en.png)
 
