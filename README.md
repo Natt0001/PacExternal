@@ -18,7 +18,7 @@ Windows x64 &nbsp; · &nbsp; Français et anglais
 
 ![Interface de PacExternal avec des réglages d’affichage d’exemple](.github/readme/interface-fr.png)
 
-<p align="center"><sub>Votre affichage, vos commandes et vos préférences dans une seule interface. Réglages présentés à titre d’exemple.</sub></p>
+<p align="center"><sub>Les commandes principales de chaque jeu, réunies dans un tableau de bord. Réglages présentés à titre d’exemple.</sub></p>
 
 ## Fonctionnalités
 
@@ -59,13 +59,13 @@ Des ratés restent possibles à très haute vitesse et à courte distance d’un
 <details>
 <summary>Vitesse de déplacement · bêta</summary>
 
-Ajoutez un bonus de **0 à 200 studs/s** à la vitesse du jeu dans **Local · bêta**, puis cliquez sur **Appliquer**. Exemple : une base de 20 et un bonus de 30 donnent une vitesse de 50. À 0, aucun bonus n’est ajouté.
+Ajoutez un bonus de **0 à 200 studs/s** à la vitesse du jeu dans **Personnage**, ou directement sur le tableau de bord de Basketball Zero, puis cliquez sur **Appliquer**. Exemple : une base de 20 et un bonus de 30 donnent une vitesse de 50. À 0, aucun bonus n’est ajouté.
 
 Le bonus est réappliqué si le jeu réinitialise la vitesse. **Arrêter et rétablir** ou **F12** restaure la vitesse de base. La compatibilité dépend du jeu et du personnage utilisé.
 
 ![Réglage de la vitesse de déplacement](.github/readme/local-fr.png)
 
-**Basketball Zero** dispose aussi d’un dribble personnalisé : activez-le, réglez son amplification de **×1 à ×4**, puis appliquez. ×1 conserve le geste normal ; le réglage peut ensuite être ajusté en direct. La distance obtenue dépend du déplacement et des obstacles.
+Sur son tableau de bord, **Basketball Zero** dispose aussi d’un dribble personnalisé : activez-le, réglez son amplification de **×1 à ×4**, puis appliquez. ×1 conserve le geste normal ; le réglage peut ensuite être ajusté en direct. La distance obtenue dépend du déplacement et des obstacles.
 
 </details>
 
@@ -86,7 +86,7 @@ Le bonus est réappliqué si le jeu réinitialise la vitesse. **Arrêter et rét
 
 ## Jeux
 
-RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5 et Blade Ball.
+RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5, Basketball Zero et Blade Ball.
 
 Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Shot sont en chacun pour soi. Dans RIVALS, les coéquipiers reconnus depuis le tableau restent mémorisés jusqu’au changement de serveur.
 

@@ -18,7 +18,7 @@ Windows x64 &nbsp; · &nbsp; English and French
 
 ![PacExternal interface with sample display settings](.github/readme/interface-en.png)
 
-<p align="center"><sub>Your visuals, controls and preferences in one interface. Settings shown are examples.</sub></p>
+<p align="center"><sub>Each game's main controls, together on a dedicated dashboard. Settings shown are examples.</sub></p>
 
 ## Features
 
@@ -59,7 +59,7 @@ Misses can still occur at very high speed and close to an opponent.
 <details>
 <summary>Movement speed · beta</summary>
 
-Add a bonus of **0 to 200 studs/s** to the game's speed in **Local · beta**, then select **Apply**. For example, a base of 20 and a bonus of 30 give a speed of 50. Zero adds no bonus.
+Add a bonus of **0 to 200 studs/s** to the game's speed under **Character**, or directly on the Basketball Zero dashboard, then select **Apply**. For example, a base of 20 and a bonus of 30 give a speed of 50. Zero adds no bonus.
 
 The bonus reapplies if the game resets the speed. **Stop and restore** or **F12** restores the base speed. Compatibility depends on the game and character.
 
@@ -86,7 +86,7 @@ The bonus reapplies if the game resets the speed. **Stop and restore** or **F12*
 
 ## Games
 
-RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5 and Blade Ball.
+RIVALS, Arsenal, BLITZ FPS, Revolver Arena, Hypershot, One Tap, Pixel Arena, KILLSTREAK, Phantom Forces, One Shot, BloxStrike, BRM5, Basketball Zero and Blade Ball.
 
 Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Shot are free for all. In RIVALS, teammates identified from the scoreboard are remembered until you change servers.
 
