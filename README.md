@@ -46,11 +46,15 @@ Windows x64 &nbsp; · &nbsp; Français et anglais
 
 Activez l’assistance parry et choisissez son raccourci. Le suivi de balle affiche sa direction, sa distance et son cadre, y compris un repère hors écran.
 
+Le mode **Adaptatif**, activé par défaut, ajuste l’anticipation à la vitesse de la balle et au ping moyen. Le mode **Manuel** permet de fixer une avance de **0 à 190 ms**. Le ping moyen et son palier sont affichés dans le profil.
+
+Le **mode léger** réduit la charge de PacExternal pendant la partie.
+
 Activez **Lag Ball** dans les paramètres de Blade Ball. **Smooth Ball n’est pas pris en charge.**
 
 La **distance minimale de départ** se règle de **0 à 100 unités**. La zone augmente ensuite automatiquement avec la vitesse d’approche. À 0, la balle doit atteindre l’intérieur du personnage à faible vitesse. Le réglage reste facultatif : l’anticipation automatique est conservée par défaut.
 
-Des ratés restent possibles à très haute vitesse et à courte distance d’un adversaire.
+Le déclenchement peut encore être précoce ; des ratés restent possibles à très haute vitesse et à courte distance d’un adversaire.
 
 ![Profil Blade Ball et distance minimale](.github/readme/blade-fr.png)
 
@@ -92,7 +96,7 @@ Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Sh
 
 | Profil | À savoir |
 | :--- | :--- |
-| **Blade Ball · bêta** | Parry automatique, raccourci, suivi de balle et distance minimale personnalisable. Des ratés restent possibles sur les échanges très rapides. |
+| **Blade Ball · bêta** | Parry Adaptatif ou Manuel, ping moyen, suivi de balle et distance minimale personnalisable. Des ratés restent possibles sur les échanges très rapides. |
 | **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec amplification réglable de ×1 à ×4. |
 | **BloxStrike** | Bomb Defusal : joueurs et bots, équipes automatiques. Cadres et suivi sur les adversaires visibles uniquement. |
 | **BRM5** | PvP Sandbox : équipes automatiques avec les marqueurs d’alliés du jeu actifs. Les autres modes ne sont pas pris en charge. |

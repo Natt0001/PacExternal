@@ -46,11 +46,15 @@ Windows x64 &nbsp; · &nbsp; English and French
 
 Enable parry assistance and choose its shortcut. Ball tracking shows its direction, distance and box, including an off-screen indicator.
 
+**Adaptive** mode, enabled by default, adjusts anticipation to ball speed and average ping. **Manual** mode lets you set anticipation from **0 to 190 ms**. The profile shows average ping and its tier.
+
+**Low overhead mode** reduces PacExternal’s workload during play.
+
 Enable **Lag Ball** in Blade Ball settings. **Smooth Ball is not supported.**
 
 Set the **starting minimum distance** from **0 to 100 studs**. The zone then grows automatically with approach speed. At 0, a slow ball must reach inside your character. This setting is optional: automatic anticipation remains the default.
 
-Misses can still occur at very high speed and close to an opponent.
+Timing may still be early; misses can still occur at very high speed and close to an opponent.
 
 ![Blade Ball profile and minimum distance](.github/readme/blade-en.png)
 
@@ -92,7 +96,7 @@ Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Sh
 
 | Profile | Compatibility |
 | :--- | :--- |
-| **Blade Ball · beta** | Automatic parry, shortcut, ball tracking and adjustable minimum distance. Misses remain possible during very fast exchanges. |
+| **Blade Ball · beta** | Adaptive or Manual parry, average ping, ball tracking and adjustable minimum distance. Misses remain possible during very fast exchanges. |
 | **Basketball Zero** | Movement speed bonus and custom dribble amplification from ×1 to ×4. |
 | **BloxStrike** | Bomb Defusal: players, bots and automatic teams. Boxes and tracking are limited to visible opponents. |
 | **BRM5** | PvP Sandbox: automatic teams with the game's teammate markers enabled. Other modes are not supported. |
