@@ -50,6 +50,10 @@ Le mode **Adaptatif**, activé par défaut, ajuste l’anticipation à la vitess
 
 Le **mode léger** réduit la charge de PacExternal pendant la partie.
 
+Activez **Charger ma SOF automatiquement** pour charger votre capacité et reprendre le parry après sa relance. Le parry normal conserve un seul appui par arrivée de balle.
+
+Le **mode Clash bêta**, facultatif, possède son propre raccourci : **XButton1** par défaut, personnalisable. Choisissez **Maintenir** ou **Basculer**, puis ajustez le rayon et la cadence de **5 à 100 appuis/s demandés**. Le parry normal reprend lorsque Clash est désactivé par son raccourci. Le débit réel dépend du jeu et des performances.
+
 Activez **Lag Ball** dans les paramètres de Blade Ball. **Smooth Ball n’est pas pris en charge.**
 
 La **distance minimale de départ** se règle de **0 à 100 unités**. La zone augmente ensuite automatiquement avec la vitesse d’approche. À 0, la balle doit atteindre l’intérieur du personnage à faible vitesse. Le réglage reste facultatif : l’anticipation automatique est conservée par défaut.

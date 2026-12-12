@@ -50,6 +50,10 @@ Enable parry assistance and choose its shortcut. Ball tracking shows its directi
 
 **Low overhead mode** reduces PacExternal’s workload during play.
 
+Enable **Automatically charge my SOF** to charge your ability and resume parrying after its release. Normal parry keeps a single input for each incoming ball.
+
+The optional **beta Clash mode** has its own customizable shortcut, **XButton1** by default. Choose **Hold** or **Toggle**, then adjust the range and requested rate from **5 to 100 inputs/s**. Normal parry resumes when Clash is turned off with its shortcut. Actual rate depends on the game and performance.
+
 Enable **Lag Ball** in Blade Ball settings. **Smooth Ball is not supported.**
 
 Set the **starting minimum distance** from **0 to 100 studs**. The zone then grows automatically with approach speed. At 0, a slow ball must reach inside your character. This setting is optional: automatic anticipation remains the default.
