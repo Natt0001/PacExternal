@@ -52,13 +52,17 @@ Enable parry assistance and choose its shortcut. Ball tracking shows its directi
 
 Enable **Automatically charge my SOF** to charge your ability and resume parrying after its release. Normal parry keeps a single input for each incoming ball.
 
-The optional **beta Clash mode** has its own customizable shortcut, **XButton1** by default. Choose **Hold** or **Toggle**, then adjust the range and requested rate from **5 to 100 inputs/s**. Normal parry resumes when Clash is turned off with its shortcut. Actual rate depends on the game and performance.
+The optional **beta Macro / Clash** has its own customizable shortcut, **XButton1** by default. With parry enabled, choose **Hold** or **Toggle**, then enter a requested rate from **1 to 1,000 inputs/s**. The macro repeats F regardless of ball distance or target. Normal parry resumes when it stops. Actual throughput depends on Windows and the game; game cooldowns still apply.
+
+The **floating status** shows AP, macro and SOF charge states with their shortcuts. Drag it to move it; its position is saved and it remains visible when the main window is minimized. **Exclude status from capture** is enabled by default; check the result in your sharing application.
+
+Debug tracking includes an **AP trigger ring**, anchored at your character’s feet. Its radius follows the assistance threshold; it does not show a server-guaranteed parry range.
 
 Enable **Lag Ball** in Blade Ball settings. **Smooth Ball is not supported.**
 
 Set the **starting minimum distance** from **0 to 100 studs**. The zone then grows automatically with approach speed. At 0, a slow ball must reach inside your character. This setting is optional: automatic anticipation remains the default.
 
-Timing may still be early; misses can still occur at very high speed and close to an opponent.
+Misses can still occur at very high speed and close to an opponent.
 
 ![Blade Ball profile and minimum distance](.github/readme/blade-en.png)
 
@@ -100,7 +104,7 @@ Teams follow the selected profile and game mode. One Tap, Pixel Arena and One Sh
 
 | Profile | Compatibility |
 | :--- | :--- |
-| **Blade Ball · beta** | Adaptive or Manual parry, average ping, ball tracking and adjustable minimum distance. Misses remain possible during very fast exchanges. |
+| **Blade Ball · beta** | Adaptive or Manual parry, independent macro, floating status and trigger ring. Misses remain possible during very fast exchanges. |
 | **Basketball Zero** | Movement speed bonus and custom dribble amplification from ×1 to ×4. |
 | **BloxStrike** | Bomb Defusal: players, bots and automatic teams. Boxes and tracking are limited to visible opponents. |
 | **BRM5** | PvP Sandbox: automatic teams with the game's teammate markers enabled. Other modes are not supported. |

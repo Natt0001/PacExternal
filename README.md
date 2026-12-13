@@ -52,13 +52,17 @@ Le **mode léger** réduit la charge de PacExternal pendant la partie.
 
 Activez **Charger ma SOF automatiquement** pour charger votre capacité et reprendre le parry après sa relance. Le parry normal conserve un seul appui par arrivée de balle.
 
-Le **mode Clash bêta**, facultatif, possède son propre raccourci : **XButton1** par défaut, personnalisable. Choisissez **Maintenir** ou **Basculer**, puis ajustez le rayon et la cadence de **5 à 100 appuis/s demandés**. Le parry normal reprend lorsque Clash est désactivé par son raccourci. Le débit réel dépend du jeu et des performances.
+La **Macro / Clash bêta**, facultative, possède son propre raccourci : **XButton1** par défaut, personnalisable. Avec le parry activé, choisissez **Maintenir** ou **Basculer**, puis saisissez une cadence de **1 à 1 000 appuis/s demandés**. La macro répète F indépendamment de la distance et de la cible de la balle. Le parry normal reprend à son arrêt. Le débit réel dépend de Windows et du jeu ; les cooldowns du jeu restent présents.
+
+Le **statut flottant** affiche l’état de l’AP, de la macro et de la charge SOF avec leurs raccourcis. Glissez-le pour le déplacer ; sa position est enregistrée et il reste visible lorsque la fenêtre principale est réduite. L’option **Masquer le statut dans les captures** est activée par défaut ; vérifiez le résultat dans votre logiciel de partage.
+
+Le debug propose un **cercle de déclenchement AP**, ancré aux pieds du personnage. Son rayon évolue avec le seuil calculé de l’assistance ; il ne représente pas une portée garantie par le serveur.
 
 Activez **Lag Ball** dans les paramètres de Blade Ball. **Smooth Ball n’est pas pris en charge.**
 
 La **distance minimale de départ** se règle de **0 à 100 unités**. La zone augmente ensuite automatiquement avec la vitesse d’approche. À 0, la balle doit atteindre l’intérieur du personnage à faible vitesse. Le réglage reste facultatif : l’anticipation automatique est conservée par défaut.
 
-Le déclenchement peut encore être précoce ; des ratés restent possibles à très haute vitesse et à courte distance d’un adversaire.
+Des ratés restent possibles à très haute vitesse et à courte distance d’un adversaire.
 
 ![Profil Blade Ball et distance minimale](.github/readme/blade-fr.png)
 
@@ -100,7 +104,7 @@ Les équipes suivent le profil et le mode de jeu. One Tap, Pixel Arena et One Sh
 
 | Profil | À savoir |
 | :--- | :--- |
-| **Blade Ball · bêta** | Parry Adaptatif ou Manuel, ping moyen, suivi de balle et distance minimale personnalisable. Des ratés restent possibles sur les échanges très rapides. |
+| **Blade Ball · bêta** | Parry Adaptatif ou Manuel, macro indépendante, statut flottant et cercle de déclenchement. Des ratés restent possibles sur les échanges très rapides. |
 | **Basketball Zero** | Bonus de vitesse et dribble personnalisé, avec amplification réglable de ×1 à ×4. |
 | **BloxStrike** | Bomb Defusal : joueurs et bots, équipes automatiques. Cadres et suivi sur les adversaires visibles uniquement. |
 | **BRM5** | PvP Sandbox : équipes automatiques avec les marqueurs d’alliés du jeu actifs. Les autres modes ne sont pas pris en charge. |
