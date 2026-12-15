@@ -52,7 +52,7 @@ Enable parry assistance and choose its shortcut. Ball tracking shows its directi
 
 Enable **Automatically charge my SOF** to charge your ability and resume parrying after its release. Normal parry keeps a single input for each incoming ball.
 
-The optional **beta Macro / Clash** has its own customizable shortcut, **XButton1** by default. With parry enabled, choose **Hold** or **Toggle**, then enter a requested rate from **1 to 1,000 inputs/s**. The macro repeats F regardless of ball distance or target. Normal parry resumes when it stops. Actual throughput depends on Windows and the game; game cooldowns still apply.
+The optional **beta Macro / Clash** has its own customizable shortcut, **XButton1** by default. Choose **Hold** or **Toggle**, then enter a requested rate from **1 to 1,000 inputs/s**. The macro repeats F without enabling AP and also works during your SOF, regardless of ball distance or target. Normal parry, if enabled, resumes when it stops. Actual throughput depends on Windows and the game; game cooldowns still apply. High rates may reduce FPS.
 
 The **floating status** shows AP, macro and SOF charge states with their shortcuts. Drag it to move it; its position is saved and it remains visible when the main window is minimized. **Exclude status from capture** is enabled by default; check the result in your sharing application.
 

@@ -52,7 +52,7 @@ Le **mode léger** réduit la charge de PacExternal pendant la partie.
 
 Activez **Charger ma SOF automatiquement** pour charger votre capacité et reprendre le parry après sa relance. Le parry normal conserve un seul appui par arrivée de balle.
 
-La **Macro / Clash bêta**, facultative, possède son propre raccourci : **XButton1** par défaut, personnalisable. Avec le parry activé, choisissez **Maintenir** ou **Basculer**, puis saisissez une cadence de **1 à 1 000 appuis/s demandés**. La macro répète F indépendamment de la distance et de la cible de la balle. Le parry normal reprend à son arrêt. Le débit réel dépend de Windows et du jeu ; les cooldowns du jeu restent présents.
+La **Macro / Clash bêta**, facultative, possède son propre raccourci : **XButton1** par défaut, personnalisable. Choisissez **Maintenir** ou **Basculer**, puis saisissez une cadence de **1 à 1 000 appuis/s demandés**. La macro répète F sans activer l’AP et fonctionne aussi pendant votre SOF, indépendamment de la distance et de la cible de la balle. Le parry normal, s’il est activé, reprend à son arrêt. Le débit réel dépend de Windows et du jeu ; les cooldowns du jeu restent présents. Une cadence élevée peut réduire les FPS.
 
 Le **statut flottant** affiche l’état de l’AP, de la macro et de la charge SOF avec leurs raccourcis. Glissez-le pour le déplacer ; sa position est enregistrée et il reste visible lorsque la fenêtre principale est réduite. L’option **Masquer le statut dans les captures** est activée par défaut ; vérifiez le résultat dans votre logiciel de partage.
 
